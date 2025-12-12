@@ -1,0 +1,2 @@
+Con una firma digital, la integridad y autenticidad
+de la información quedan protegidas mediante criptografía.

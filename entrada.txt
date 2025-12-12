@@ -1,0 +1,2 @@
+La criptografía protege la información transformándola en algo que solo quien tiene
+ la clave puede entender.Sin criptografía, la seguridad digital sería solo una ilusión.
